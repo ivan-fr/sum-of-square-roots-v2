@@ -1,0 +1,23 @@
+import SumOfSquareRoots
+
+#print axioms SumOfSquareRoots.sqrt_one_add_approx
+#print axioms SumOfSquareRoots.sqrt_one_add_approx8
+#print axioms SumOfSquareRoots.k2_lower_bound
+#print axioms SumOfSquareRoots.k2_exact_constant_bound
+#print axioms SumOfSquareRoots.k2_upper_bound_family
+#print axioms SumOfSquareRoots.k2_upper_bound
+#print axioms SumOfSquareRoots.k3_exact_moment_cancellation
+#print axioms SumOfSquareRoots.k3_upper_bound_family
+#print axioms SumOfSquareRoots.k3_upper_bound
+#print axioms SumOfSquareRoots.k4_exact_moment_cancellation
+#print axioms SumOfSquareRoots.k4_pair_approx
+#print axioms SumOfSquareRoots.k4_upper_bound_family
+#print axioms SumOfSquareRoots.k4_upper_bound
+#print axioms SumOfSquareRoots.vandermonde_wall_moments
+#print axioms SumOfSquareRoots.leading_coeff_identity
+#print axioms SumOfSquareRoots.automatic_rational_square
+#print axioms SumOfSquareRoots.universal_D2_zero
+#print axioms SumOfSquareRoots.universal_U1_limit
+#print axioms SumOfSquareRoots.z_center_norm_sq
+#print axioms SumOfSquareRoots.z_center_not_root_of_unity
+#print axioms SumOfSquareRoots.base_k2_moments
